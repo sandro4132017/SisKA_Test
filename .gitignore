@@ -1,0 +1,16 @@
+# Node.js
+/node_modules
+
+# WhatsApp Web JS Auth & Cache
+/.wwebjs_auth/
+
+# Environment variables
+.env
+
+# Logs
+logs/
+*.log
+
+# Database files
+*.db
+*.sqlite
